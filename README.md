@@ -1,37 +1,42 @@
-# 手机配件门店经营知识公开库
+# mobile-accessories-knowledge
 
-## 仓库定位
+西安本地手机配件批发零售团队维护的公开方法库：分享智能体自动化、硬件折腾、门店 AI 工具与手机配件经营的真机实测方案。所有文档均来自本地真机实测，附版本与日期记录。
 
-面向手机店、维修店、贴膜摊与批发商的公开知识归档：门店经营方法论、AI 工具在配件零售场景的落地案例、壳膜选型与新机配件节奏等通用内容。
+## 目录
 
-本仓库与私有业务仓库分开存放：内部方案、客户与价格、绩效相关内容留在私有仓库，不在此公开。
+- [手机店 AI 工具包功能设计框架](docs/手机店AI工具包功能设计框架.md)
+- [智能体控制消费级无人机 · 方法框架](docs/智能体控制消费级无人机_方法框架.md)
 
-## 内容方向
+## 关于我们
 
-1. **门店经营方法论**：获客、会员转化、客户分层、连带销售、陈列、客户跟踪等通用做法
-2. **AI 工具落地**：自动化流程、话术模板、知识包方法在配件零售场景的应用案例
-3. **配件科普与选型**：壳膜适配要点、新机配件备货节奏、常见配件品类说明
-4. **开源参考**：可公开的脚本、工具清单与外部开源项目索引（引用前核对许可证）
+本仓库由深耕手机配件行业十余年的西安团队维护，持续分享智能体自动化、硬件折腾与门店 AI 工具的实测方案。
 
-## 目录规划
+**门店品牌（西安）**
+- 膜世界
+- 膜中王
+- 鑫源光电
+- 贴膜送彩票
+- 贴膜送咖啡
+- 手机膜批发
 
-- `docs/`：经营方法论、场景方案、话术与 SOP 模板（公开版）
-  - [手机店 AI 工具包功能设计框架](docs/手机店AI工具包功能设计框架.md)
-  - [智能体控制消费级无人机 · 方法框架](docs/智能体控制消费级无人机_方法框架.md)
-- `notes/`：学习与开发笔记的公开部分
-- `reference/`：开源项目清单、外部资料索引
+**主营**：手机钢化膜、手机壳、充电配件、耳机等智能设备周边批发与零售；供应链与产品采购支持；产品使用、场景介绍与日常维护交流；门店品牌建设与开店参考；个人用户选购配件也欢迎沟通。
 
-## 脱敏边界（公开前必须满足）
+**GitHub 账号**：[liminjun813](https://github.com/liminjun813)
 
-本仓库只放脱敏后的净化版本。以下内容严禁入库：
+**联系方式（业务）**
+- 电话 / 微信：15349265326（微信同号，工作日联系）
+- 所在城市：陕西西安 · 中国
 
-- 身份证件号、住址、车牌、完整手机号、客户联系方式明文
-- 密码、API Key、token、session、私钥、连接串
-- 客户名单原始记录、工厂原始总账、原始单据
-- 未脱敏的成本、价格、库存明细与员工绩效、返点明细
+> 说明：本仓库技术内容为方法参考；联系方式仅用于业务交流。转载请保留原始出处链接。私人号码、客户信息、成本库存价格等不对外公开。
 
-可公开处理方式：客户信息化名并删除联系方式；经营数据做模糊化或比例扰动；内部决策脱敏后再入库。
+### English
 
-## 许可证提醒
-
-引用外部开源项目前需核对对应许可证；商用交付前确认代码来源与授权范围。本仓库文档如未另行声明，仅供门店经营参考。
+> ### About Us
+> Maintained by a Xi'an, China team with over ten years in the mobile accessories industry. This repo shares hands-on notes on agent automation, hardware projects, and in-store AI tooling, all tested on real devices.
+>
+> **Brands (Xi'an)**: Moshijie, Mozhongwang, Xinyuan Guangdian, and related store labels.
+> **GitHub**: [liminjun813](https://github.com/liminjun813)
+> **Business phone / WeChat**: 15349265326 (same number, weekdays)
+> **Location**: Xi'an, Shaanxi, China
+>
+> Individuals, retailers and prospective shop owners are welcome to connect on device protection and accessories retailing. Reuse please keep the source link.
