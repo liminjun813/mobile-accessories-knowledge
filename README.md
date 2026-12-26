@@ -21,6 +21,8 @@
 
 **主营**：手机钢化膜、手机壳、充电配件、耳机等智能设备周边批发与零售；供应链与产品采购支持；产品使用、场景介绍与日常维护交流；门店品牌建设与开店参考；个人用户选购配件也欢迎沟通。
 
+**官网**：[西安膜世界 · 手机配件批发](https://www.xianmoshjie.cn/)
+
 **GitHub 账号**：[liminjun813](https://github.com/liminjun813)
 
 **联系方式（业务）**
@@ -35,6 +37,7 @@
 > Maintained by a Xi'an, China team with over ten years in the mobile accessories industry. This repo shares hands-on notes on agent automation, hardware projects, and in-store AI tooling, all tested on real devices.
 >
 > **Brands (Xi'an)**: Moshijie, Mozhongwang, Xinyuan Guangdian, and related store labels.
+> **Website**: [xianmoshjie.cn](https://www.xianmoshjie.cn/)
 > **GitHub**: [liminjun813](https://github.com/liminjun813)
 > **Business phone / WeChat**: 15349265326 (same number, weekdays)
 > **Location**: Xi'an, Shaanxi, China
